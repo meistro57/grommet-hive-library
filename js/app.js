@@ -60,6 +60,7 @@
     report: 'Report', blues: 'Blues'
 ,
     thanksgiving: 'Holiday', christmas: 'Holiday', holiday: 'Holiday', turkey: 'Holiday', gobble: 'Holiday', pumpernickel: 'Holiday',
+    vintage: 'Vintage',
   };
   // Display-only fixes for slug-generated titles (catalog titles stay the keys).
   const prettyFix = [[/\bLlc\b/g, 'LLC'], [/\bDj\b/g, 'DJ'], [/\bQmu\b/g, 'QMU'], [/\bBrendas\b/g, "Brenda's"], [/\bRomys\b/g, "Romy's"], [/\bLifes\b/g, "Life's"]];
@@ -71,6 +72,7 @@
       const lower = t.title.toLowerCase();
       const mood = [];
       Object.keys(tagMap).forEach((k) => { if (lower.includes(k) && !mood.includes(tagMap[k])) mood.push(tagMap[k]); });
+      if (t.tags) t.tags.forEach((tag) => { if (!mood.includes(tag)) mood.push(tag); });
       if (!mood.length) mood.push('Vibe');
       const slug = (t.audio.split('/').pop() || '').replace(/\.[a-z0-9]+$/i, '') || 'track-' + i;
       return { ...t, name: pretty(t.title), slug, no: i + 1, mood, isNew: i >= n - 4, hay: (t.title + ' ' + mood.join(' ')).toLowerCase() };
@@ -91,7 +93,7 @@
     if (S.mood === 'Favourites') list = list.filter((t) => S.favs.has(t.title));
     else if (S.mood !== 'All') list = list.filter((t) => t.mood.includes(S.mood));
     if (S.q) { const terms = S.q.toLowerCase().split(/\s+/).filter(Boolean); list = list.filter((t) => terms.every((w) => t.hay.includes(w))); }
-    if (S.sort === 'newest') list.reverse();
+    if (S.sort === 'newest') { list.sort((a, b) => { const ya = a.year || 2026, yb = b.year || 2026; if (ya !== yb) return yb - ya; return 0; }); }
     else if (S.sort === 'a-z') list.sort((a, b) => a.name.localeCompare(b.name));
     else if (S.sort === 'z-a') list.sort((a, b) => b.name.localeCompare(a.name));
     S.view = list;
