@@ -864,7 +864,11 @@
     {
       "title": "Between the Bits & the Bloodstream",
       "audio": "audio/between-the-bits-and-the-bloodstream.mp3",
-      "cover": "covers/between-the-bits-and-the-bloodstream.png"
+      "cover": "covers/between-the-bits-and-the-bloodstream.png",
+      "year": 2024,
+      "tags": [
+        "Vintage"
+      ]
     },
     {
       "title": "Comet 7",
