@@ -879,6 +879,11 @@
       "title": "69 Passes to Valhalla",
       "audio": "audio/69-passes-to-valhalla.mp3",
       "cover": "covers/69-passes-to-valhalla.jpg"
+    },
+    {
+      "title": "Blaster PB",
+      "audio": "audio/blaster-pb.mp3",
+      "cover": "covers/blaster-pb.jpg"
     }
   ]
 }
