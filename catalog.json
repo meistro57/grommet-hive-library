@@ -874,6 +874,11 @@
       "title": "Comet 7",
       "audio": "audio/comet-7.mp3",
       "cover": "covers/comet-7.jpg"
+    },
+    {
+      "title": "69 Passes to Valhalla",
+      "audio": "audio/69-passes-to-valhalla.mp3",
+      "cover": "covers/69-passes-to-valhalla.jpg"
     }
   ]
 }
