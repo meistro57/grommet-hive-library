@@ -884,6 +884,11 @@
       "title": "Blaster PB",
       "audio": "audio/blaster-pb.mp3",
       "cover": "covers/blaster-pb.jpg"
+    },
+    {
+      "title": "Donkadonk",
+      "audio": "audio/donkadonk.mp3",
+      "cover": "covers/donkadonk.jpg"
     }
   ]
 }
