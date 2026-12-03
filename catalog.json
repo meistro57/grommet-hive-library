@@ -894,6 +894,11 @@
       "title": "Stubborn Little Bee",
       "audio": "audio/stubborn-little-bee.mp3",
       "cover": "covers/stubborn-little-bee.jpg"
+    },
+    {
+      "title": "One Small Bolt",
+      "audio": "audio/one-small-bolt.mp3",
+      "cover": "covers/one-small-bolt.jpg"
     }
   ]
 }
