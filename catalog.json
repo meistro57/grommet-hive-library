@@ -889,6 +889,11 @@
       "title": "Donkadonk",
       "audio": "audio/donkadonk.mp3",
       "cover": "covers/donkadonk.jpg"
+    },
+    {
+      "title": "Stubborn Little Bee",
+      "audio": "audio/stubborn-little-bee.mp3",
+      "cover": "covers/stubborn-little-bee.jpg"
     }
   ]
 }
