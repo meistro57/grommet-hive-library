@@ -920,6 +920,11 @@
       "title": "Grass Grows Through the Asphalt",
       "audio": "audio/grass-grows-through-the-asphalt.mp3",
       "cover": "covers/grass-grows-through-the-asphalt.jpg"
+    },
+    {
+      "title": "I Only Sold You a Paintbrush",
+      "audio": "audio/i-only-sold-you-a-paintbrush.mp3",
+      "cover": "covers/i-only-sold-you-a-paintbrush.jpg"
     }
   ]
 }
