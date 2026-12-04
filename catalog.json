@@ -915,6 +915,11 @@
       "subtitle": "Same Old Shit with a Better GUI",
       "audio": "audio/weve-come-a-long-way-to-get-nowhere.mp3",
       "cover": "covers/weve-come-a-long-way-to-get-nowhere.jpg"
+    },
+    {
+      "title": "Grass Grows Through the Asphalt",
+      "audio": "audio/grass-grows-through-the-asphalt.mp3",
+      "cover": "covers/grass-grows-through-the-asphalt.jpg"
     }
   ]
 }
