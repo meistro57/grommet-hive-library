@@ -925,6 +925,11 @@
       "title": "I Only Sold You a Paintbrush",
       "audio": "audio/i-only-sold-you-a-paintbrush.mp3",
       "cover": "covers/i-only-sold-you-a-paintbrush.jpg"
+    },
+    {
+      "title": "Friday at the Firing Range (The Steel Can Wait)",
+      "audio": "audio/friday-at-the-firing-range.mp3",
+      "cover": "covers/friday-at-the-firing-range.jpg"
     }
   ]
 }
