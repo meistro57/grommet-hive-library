@@ -899,6 +899,11 @@
       "title": "One Small Bolt",
       "audio": "audio/one-small-bolt.mp3",
       "cover": "covers/one-small-bolt.jpg"
+    },
+    {
+      "title": "The Ballad of the Vectoriologist",
+      "audio": "audio/the-ballad-of-the-vectoriologist.mp3",
+      "cover": "covers/the-ballad-of-the-vectoriologist.jpg"
     }
   ]
 }
