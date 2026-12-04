@@ -909,6 +909,12 @@
       "title": "The Ballad of the Vectoriologist (Sung)",
       "audio": "audio/the-ballad-of-the-vectoriologist-sung.mp3",
       "cover": "covers/the-ballad-of-the-vectoriologist-sung.jpg"
+    },
+    {
+      "title": "We've Come a Long Way to Get Nowhere",
+      "subtitle": "Same Old Shit with a Better GUI",
+      "audio": "audio/weve-come-a-long-way-to-get-nowhere.mp3",
+      "cover": "covers/weve-come-a-long-way-to-get-nowhere.jpg"
     }
   ]
 }
