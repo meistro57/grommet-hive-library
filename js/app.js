@@ -93,7 +93,13 @@
     if (S.mood === 'Favourites') list = list.filter((t) => S.favs.has(t.title));
     else if (S.mood !== 'All') list = list.filter((t) => t.mood.includes(S.mood));
     if (S.q) { const terms = S.q.toLowerCase().split(/\s+/).filter(Boolean); list = list.filter((t) => terms.every((w) => t.hay.includes(w))); }
-    if (S.sort === 'newest') { list.sort((a, b) => { const ya = a.year || 2026, yb = b.year || 2026; if (ya !== yb) return yb - ya; return 0; }); }
+    // Sort order is CATALOG POSITION (`no`), which IS insertion order: prepare() numbers
+    // tracks in the order catalog.json lists them and nothing else reorders it.
+    // Do NOT switch this back to `t.year` — only some tracks carry a year, and any
+    // `year || <default>` silently declares the untagged ones newest or oldest.
+    // If something upstream ever sorts catalog.json, these two branches invert silently.
+    if (S.sort === 'newest') list.sort((a, b) => b.no - a.no);
+    else if (S.sort === 'oldest') list.sort((a, b) => a.no - b.no);
     else if (S.sort === 'a-z') list.sort((a, b) => a.name.localeCompare(b.name));
     else if (S.sort === 'z-a') list.sort((a, b) => b.name.localeCompare(a.name));
     S.view = list;
