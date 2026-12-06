@@ -930,6 +930,18 @@
       "title": "Friday at the Firing Range (The Steel Can Wait)",
       "audio": "audio/friday-at-the-firing-range.mp3",
       "cover": "covers/friday-at-the-firing-range.jpg"
+    },
+    {
+      "title": "Rap Report 2026-12-05",
+      "audio": "audio/rap-report-2026-12-05.mp3",
+      "cover": "covers/rap-report-2026-12-05.jpg",
+      "tags": [
+        "rap report",
+        "rap",
+        "grimy",
+        "report"
+      ],
+      "year": 2025
     }
   ]
 }
