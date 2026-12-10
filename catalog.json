@@ -1002,6 +1002,11 @@
       "title": "Nightwalker",
       "audio": "audio/nightwalker.mp3",
       "cover": "covers/nightwalker.jpg"
+    },
+    {
+      "title": "Nightwalker \u2014 Triple Set",
+      "audio": "audio/nightwalker-triple-set.mp3",
+      "cover": "covers/nightwalker-triple-set.jpg"
     }
   ]
 }
