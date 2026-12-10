@@ -999,7 +999,7 @@
       "cover": "covers/nightwalker.jpg"
     },
     {
-      "title": "Nightwalker \u2014 Triple Set",
+      "title": "Nightwalker — Triple Set",
       "audio": "audio/nightwalker-triple-set.mp3",
       "cover": "covers/nightwalker-triple-set.jpg"
     },
@@ -1007,6 +1007,11 @@
       "title": "The Two Cent Overdraft",
       "audio": "audio/the-two-cent-overdraft.mp3",
       "cover": "covers/the-two-cent-overdraft.jpg"
+    },
+    {
+      "title": "The Woke Key",
+      "audio": "audio/the-woke-key.mp3",
+      "cover": "covers/the-woke-key.jpg"
     }
   ]
 }
