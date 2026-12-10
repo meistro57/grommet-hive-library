@@ -997,6 +997,11 @@
       "title": "Feet Don't Ask",
       "audio": "audio/feet-don-t-ask.mp3",
       "cover": "covers/feet-don-t-ask.jpg"
+    },
+    {
+      "title": "Nightwalker",
+      "audio": "audio/nightwalker.mp3",
+      "cover": "covers/nightwalker.jpg"
     }
   ]
 }
