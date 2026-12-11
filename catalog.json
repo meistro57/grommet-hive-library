@@ -1012,6 +1012,16 @@
       "title": "The Woke Key",
       "audio": "audio/the-woke-key.mp3",
       "cover": "covers/the-woke-key.jpg"
+    },
+    {
+      "title": "Smack Talk Bandit",
+      "audio": "audio/smack-talk-bandit.mp3",
+      "cover": "covers/smack-talk-bandit.jpg",
+      "year": 2026,
+      "tags": [
+        "rap report",
+        "2026-12-11"
+      ]
     }
   ]
 }
