@@ -999,7 +999,7 @@
       "cover": "covers/nightwalker.jpg"
     },
     {
-      "title": "Nightwalker — Triple Set",
+      "title": "Nightwalker \u2014 Triple Set",
       "audio": "audio/nightwalker-triple-set.mp3",
       "cover": "covers/nightwalker-triple-set.jpg"
     },
@@ -1041,6 +1041,17 @@
       "tags": [
         "70s night mix",
         "cosmic pop",
+        "2026-12-14"
+      ]
+    },
+    {
+      "title": "The Ledger at the Stone",
+      "audio": "audio/the-ledger-at-the-stone.mp3",
+      "cover": "covers/the-ledger-at-the-stone.jpg",
+      "year": 2026,
+      "tags": [
+        "industrial folk",
+        "solstice",
         "2026-12-14"
       ]
     }
