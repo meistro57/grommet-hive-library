@@ -1054,6 +1054,11 @@
         "solstice",
         "2026-12-14"
       ]
+    },
+    {
+      "title": "Rabbit Hole Plunger",
+      "audio": "audio/rabbit-hole-plunger.mp3",
+      "cover": "covers/rabbit-hole-plunger.jpg"
     }
   ]
 }
