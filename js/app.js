@@ -123,7 +123,7 @@
   function syncFilterPressed() { filtersN.querySelectorAll('.chip').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.mood === S.mood))); }
   filtersN.addEventListener('click', (e) => {
     const b = e.target.closest('.chip'); if (!b) return;
-    S.mood = b.dataset.mood; syncFilterPressed(); vt(renderGrid);
+    S.mood = b.dataset.mood; syncFilterPressed(); vt(() => { renderGrid(); adoptView(); });
   });
 
   function highlight(name) {
@@ -198,13 +198,31 @@
   });
   const shelfLabel = () => S.q ? `search “${S.q}”` : (S.mood === 'All' ? 'the shelf' : S.mood);
 
+  // Switching what the shelf shows (filter chip, sort, search) changes "what you're looking
+  // at" while a queue may still be walking the old view. If the queue was the shelf itself
+  // (not a shared link, a featured pick or a resume), re-bind it to the new view so Next
+  // stays inside the list on screen — otherwise Favourites gets you a queue of 164 tracks.
+  function adoptView() {
+    if (!S.current) return;
+    const live = S.queueLabel === 'the shelf' || S.queueLabel === 'Favourites' || S.queueLabel === 'search' || (S.q && S.queueLabel.startsWith('search'));
+    if (!live) return;
+    if (!S.view.includes(S.current)) return;   // current track not in view: keep playing it, leave the queue alone
+    if (sameList(S.queue, S.view)) return;
+    S.queue = S.view.slice();
+    S.queueLabel = shelfLabel();
+    S.qi = S.queue.indexOf(S.current);
+    buildOrder(S.qi);
+    npContext.textContent = 'from ' + S.queueLabel;
+    syncImmersive(); persist(true);
+  }
+
   let qT;
-  searchN.addEventListener('input', () => { clearTimeout(qT); qT = setTimeout(() => { S.q = searchN.value.trim(); renderGrid(); }, 90); });
+  searchN.addEventListener('input', () => { clearTimeout(qT); qT = setTimeout(() => { S.q = searchN.value.trim(); renderGrid(); adoptView(); }, 90); });
   searchN.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') { searchN.value = ''; S.q = ''; renderGrid(); searchN.blur(); }
     if (e.key === 'Enter' && S.view[0]) { playFrom(S.view[0], S.view, shelfLabel()); searchN.blur(); }
   });
-  sortN.addEventListener('change', () => { S.sort = sortN.value; vt(renderGrid); });
+  sortN.addEventListener('change', () => { S.sort = sortN.value; vt(() => { renderGrid(); adoptView(); }); });
 
   /* ---------------- cursor tilt + glare ---------------- */
   function bindTilt(root, selector) {
@@ -469,6 +487,41 @@
   audio.addEventListener('timeupdate', () => { if (!scrubbing) syncSeek(); persist(); });
   audio.addEventListener('progress', syncSeek);
   audio.addEventListener('error', () => { if (S.current) toast(`Couldn't load “${S.current.name}” — skipping`); setTimeout(() => step(1, false), 900); });
+
+  // Phone screen dimming or locking can leave a freshly-advanced track stalled a few seconds
+  // in (the element sits at readyState 0 with play() pending, and never fires 'playing' again).
+  // If we're meant to be playing and the clock hasn't moved, nudge the element back to life
+  // instead of sitting on silence for the rest of the track.
+  let nudgeT = 0;
+  function wakePlayback() {
+    if (!S.current || !audio.paused) return;
+    if (!audio.src) { audio.src = S.current.audio; }      // element lost its source: rebuild it
+    audio.load();                                          // readyState 0 after a wake: repull from the server
+    audio.play().catch(() => {});
+  }
+  // A paused element that still reports readyState 0 has dropped its buffer; reload the track
+  // so the watchdog's play() has something to start.
+  function reviveSource() {
+    if (!S.current || !audio.paused) return;
+    if (!audio.src) audio.src = S.current.audio;
+    if (audio.readyState === 0) audio.load();
+  }
+  function watchdog() {
+    if (document.hidden || audio.paused || !S.current) return;
+    if (audio.ended) return;
+    if (audio.readyState === 0) { audio.load(); audio.play().catch(() => {}); return; }
+    if (audio.readyState < 3) audio.play().catch(() => {});
+  }
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) return;
+    clearTimeout(nudgeT);
+    nudgeT = setTimeout(wakePlayback, 250);
+    setTimeout(wakePlayback, 1200);
+  });
+  setInterval(() => { reviveSource(); watchdog(); }, 5000);
+  if ('mediaSession' in navigator) {
+    try { navigator.mediaSession.setActionHandler('play', () => wakePlayback()); } catch (e) { /* unsupported */ }
+  }
 
   function syncPlayUI() {
     const playing = !audio.paused;
