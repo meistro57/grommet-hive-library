@@ -1074,6 +1074,11 @@
       "title": "Merry Crushmas (Enhanced Ability)",
       "audio": "audio/merry-crushmas-enhanced-ability.mp3",
       "cover": "covers/merry-crushmas-enhanced-ability.jpg"
+    },
+    {
+      "title": "The Light Across the Workbench",
+      "audio": "audio/the-light-across-the-workbench.mp3",
+      "cover": "covers/the-light-across-the-workbench.jpg"
     }
   ]
 }
