@@ -1089,6 +1089,11 @@
       "title": "Cosmic Service Department",
       "audio": "audio/cosmic-service-department.mp3",
       "cover": "covers/cosmic-service-department.jpg"
+    },
+    {
+      "title": "Event Horizon Turf Management",
+      "audio": "audio/event-horizon-turf-management.mp3",
+      "cover": "covers/event-horizon-turf-management.jpg"
     }
   ]
 }
