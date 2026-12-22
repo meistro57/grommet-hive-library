@@ -1109,6 +1109,14 @@
       "title": "Silver Ball Gravity Slap",
       "audio": "audio/silver-ball-gravity-slap.mp3",
       "cover": "covers/silver-ball-gravity-slap.jpg"
+    },
+    {
+      "title": "StageMind \u2014 You talk. The room follows.",
+      "audio": "audio/stagemind-you-talk-the-room-follows.mp3",
+      "cover": "covers/stagemind-you-talk-the-room-follows.jpg",
+      "tags": [
+        "Presentation"
+      ]
     }
   ]
 }
