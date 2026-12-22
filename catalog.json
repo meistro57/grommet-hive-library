@@ -1099,6 +1099,16 @@
       "title": "No Map for the Morning",
       "audio": "audio/no-map-for-the-morning.mp3",
       "cover": "covers/no-map-for-the-morning.jpg"
+    },
+    {
+      "title": "Quantum Hive Pinball",
+      "audio": "audio/quantum-hive-pinball.mp3",
+      "cover": "covers/quantum-hive-pinball.jpg"
+    },
+    {
+      "title": "Silver Ball Gravity Slap",
+      "audio": "audio/silver-ball-gravity-slap.mp3",
+      "cover": "covers/silver-ball-gravity-slap.jpg"
     }
   ]
 }
