@@ -1127,6 +1127,11 @@
       "title": "Grommet Got Run Over by a Reindeer",
       "audio": "audio/grommet-got-run-over-by-a-reindeer.mp3",
       "cover": "covers/grommet-got-run-over-by-a-reindeer.jpg"
+    },
+    {
+      "title": "The 10mm Ghost Circus",
+      "audio": "audio/the-10mm-ghost-circus.mp3",
+      "cover": "covers/the-10mm-ghost-circus.jpg"
     }
   ]
 }
