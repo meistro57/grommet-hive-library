@@ -1132,6 +1132,11 @@
       "title": "The 10mm Ghost Circus",
       "audio": "audio/the-10mm-ghost-circus.mp3",
       "cover": "covers/the-10mm-ghost-circus.jpg"
+    },
+    {
+      "title": "The Railing Had Teeth",
+      "audio": "audio/the-railing-had-teeth.mp3",
+      "cover": "covers/the-railing-had-teeth.jpg"
     }
   ]
 }
