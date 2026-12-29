@@ -1137,6 +1137,11 @@
       "title": "The Railing Had Teeth",
       "audio": "audio/the-railing-had-teeth.mp3",
       "cover": "covers/the-railing-had-teeth.jpg"
+    },
+    {
+      "title": "The Railing Had Teeth (Club Version)",
+      "audio": "audio/the-railing-had-teeth-club-version.mp3",
+      "cover": "covers/the-railing-had-teeth-club-version.jpg"
     }
   ]
 }
