@@ -1147,6 +1147,11 @@
       "title": "Candy at the Midnight Bar",
       "audio": "audio/candy-at-the-midnight-bar.mp3",
       "cover": "covers/candy-at-the-midnight-bar.jpg"
+    },
+    {
+      "title": "The Bees Are Buzzing!",
+      "audio": "audio/the-bees-are-buzzing.mp3",
+      "cover": "covers/the-bees-are-buzzing.jpg"
     }
   ]
 }
