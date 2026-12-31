@@ -1152,6 +1152,11 @@
       "title": "The Bees Are Buzzing!",
       "audio": "audio/the-bees-are-buzzing.mp3",
       "cover": "covers/the-bees-are-buzzing.jpg"
+    },
+    {
+      "title": "Beefy, Buzzing, and Bright",
+      "audio": "audio/beefy-buzzing-and-bright.mp3",
+      "cover": "covers/beefy-buzzing-and-bright.jpg"
     }
   ]
 }
